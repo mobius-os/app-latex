@@ -74,5 +74,25 @@
       ],
       "kind": "latex"
     }
-  ]
+  ],
+  "store": {
+    "category": "create",
+    "tagline": "Write polished PDFs with live preview.",
+    "description": "Write and compile LaTeX with live PDF preview and an agent that drafts your .tex.",
+    "keywords": [
+      "latex",
+      "pdf",
+      "math",
+      "paper",
+      "resume",
+      "typesetting"
+    ],
+    "screenshots": [
+      {
+        "src": "static/store/latex-screen.webp",
+        "alt": "LaTeX app with four example document projects",
+        "label": "Keep every document you write in one place."
+      }
+    ]
+  }
 }
