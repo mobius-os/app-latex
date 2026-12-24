@@ -46,7 +46,7 @@ body { margin: 0; }
 .lpx-empty p { margin: 0 0 8px; }
 .lpx-error { color: var(--danger-text, var(--danger)); font-size: 14px; line-height: 1.5; }
 .lpx-error p { margin: 8px 0; }
-.lpx-footer { margin-top: 20px; }
+.lpx-footer { margin: 20px 0 0 -16px; }
 .lpx-primary:focus-visible, .lpx-secondary:focus-visible, .lpx-project:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .lpx-root button:disabled { cursor: default; opacity: .55; }
 @media (hover: hover) {
