@@ -48,6 +48,7 @@ body { margin: 0; }
 .lpx-error p { margin: 8px 0; }
 .lpx-footer { margin: 20px 0 0 -16px; }
 .lpx-primary:focus-visible, .lpx-secondary:focus-visible, .lpx-project:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.lpx-footer .lpx-secondary:focus-visible { outline-offset: -2px; }
 .lpx-root button:disabled { cursor: default; opacity: .55; }
 @media (hover: hover) {
   .lpx-primary:hover:not(:disabled) { background: var(--btn-fill-hover, color-mix(in srgb, var(--surface-2) 88%, var(--text))); }
