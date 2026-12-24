@@ -8,7 +8,9 @@ node_modules/
 # prebuilt bundles/binaries AND the manifest that lists them out of per-app
 # history, or the first commit diverges from origin and every update is
 # forced through a three-way merge (breaks the clean-diff PR property).
-static/
+static/*
+!static/store/
+!static/store/**
 .mobius-static-assets.json
 # Install/rollback snapshots are not source.
 *.bak
